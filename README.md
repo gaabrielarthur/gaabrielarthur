@@ -8,7 +8,7 @@
 
 <h3 align="center">
 
-💻 Desenvolvedor Full Stack em Formação | 🎓 Estudante de ADS | 🚀 Apaixonado por Tecnologia
+💻 Desenvolvedor Full Stack (Foco em Back-end & Dados) | 🎓 Estudante de ADS | 🚀 Minas Gerais, Brasil
 
 </h3>
 
@@ -48,7 +48,7 @@
 ## 🚀 Sobre mim
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**  
-🗄️ Foco principal em **Back-end**, **Bancos de Dados** e **Lógica/Algoritmos**, com base sólida em desenvolvimento **Full Stack**.
+🗄️ Foco principal em **Back-end**, **Bancos de Dados** e **Lógica/Algoritmos**, com base sólida em desenvolvimento **Front end**.
 
 ### 📚 O que estou estudando e praticando
 - **Back-end & Dados:** Java, Python, PostgreSQL, SQL e Node.js
@@ -97,9 +97,7 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=gaabrielarthur&theme=tokyonight&hide_border=true" alt="Sequência de contribuições"/>
-
+  <img src="./github-metrics.svg" alt="Estatísticas do GitHub de Gabriel Arthur" />
 </div>
 
 <br/>
