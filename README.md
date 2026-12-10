@@ -1,42 +1,62 @@
-<!-- Banner de Topo (Mantenha a imagem que você já usa no seu repositório) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Gabriel%20Arthur&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20in%20Progress&descAlignY=55"/>
+
+
+
+<h1 align="center">Hello👋, I'm Gabriel Arthur</h1>
+
+
+
+<h3 align="center">
+
+💻 Desenvolvedor Full Stack (Foco em Back-end & Dados) | 🎓 Estudante de ADS | 🚀 Minas Gerais, Brasil
+
+</h3>
+
+
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Gabriel%20Arthur&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20in%20Progress&descAlignY=55" alt="Capa Gabriel Arthur" width="100%" />
+
+
+<a href="https://gaabrielarthur.github.io/presentationgaabrielarthur/" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-gaabrielarthur-181717?style=for-the-badge&logo=github"/>
+
+</a>
+
+
+
 </div>
 
-<h1 align="center">Olá 👋, eu sou o Gabriel Arthur</h1>
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack+em+Forma%C3%A7%C3%A3o;Foco+em+Back-end%2C+Java+e+Banco+de+Dados;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack+em+Forma%C3%A7%C3%A3o;Foco+em+Back-end%2C+Java+e+Banco+de+Dados;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas" alt="Typing SVG" />
-  </a>
-</p>
 
-<!-- Badges de Contato e Portfólio -->
-<p align="center">
-  <a href="https://gaabrielarthur.github.io/presentationgaabrielarthur/" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-6E40C9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO-LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:SEU-EMAIL@exemplo.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-  </a>
-  <a href="https://instagram.com/SEU-INSTAGRAM" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+<div align="center">
+
+
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Bem-vindo+ao+meu+GitHub!;Desenvolvedor+Full+Stack+em+Forma%C3%A7%C3%A3o;Estudando+HTML,+CSS,+JavaScript,+TypeScript;React+%7C+Node.js+%7C+Git+%7C+GitHub;Sempre+aprendendo+novas+tecnologias!"/>
+
+
+
+</div>
+
+
+
 
 ---
 
-### 👨‍💻 Sobre mim
+## 🚀 Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **IFTM** e desenvolvedor apaixonado por resolver problemas através de código limpo e estruturado. Meu foco principal é o desenvolvimento **Back-end** e a modelagem de **Banco de Dados**, mas também construo interfaces responsivas para entregar aplicações completas.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**  
+🗄️ Foco principal em **Back-end**, **Bancos de Dados** e **Lógica/Algoritmos**, com base sólida em desenvolvimento **Front end**.
 
-- 🔭 Atualmente desenvolvendo sistemas em **Java (JDBC / Maven)** integrados ao **PostgreSQL**.
-- 🌱 Aprimorando conhecimentos em arquitetura de software, **SOLID**, **Node.js**, **TypeScript** e **Python**.
-- 💡 Gosto de transformar regras de negócio complexas em APIs seguras e eficientes.
-- 📫 Aberto a oportunidades de estágio, projetos freelance e colaborações em código aberto.
+### 📚 O que estou estudando e praticando
+- **Back-end & Dados:** Java, Python, PostgreSQL, SQL e Node.js
+- **Front-end & Web:** React, TypeScript, JavaScript, HTML5 e CSS3
+- **Fundamentos & Ferramentas:** C / C++, estruturas de dados, Git e GitHub
+- Aprimorando conhecimentos em arquitetura de software, **SOLID**, **Node.js**, **TypeScript** e **Python**.
+- Aberto a oportunidades de estágio, projetos freelance e colaborações em código aberto.
+
+### 🎯 Objetivo
+Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados**), construindo aplicações bem estruturadas, confiáveis e escaláveis.
 
 ---
 
@@ -69,11 +89,54 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** no **IFTM** e 
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
+</div>
+
+
 ---
 
-### 📊 Estatísticas no GitHub
+## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=gaabrielarthur&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas GitHub" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaabrielarthur&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+
+<img src="https://streak-stats.demolab.com?user=gaabrielarthur&theme=tokyonight&hide_border=true" alt="Sequência de contribuições"/>
+
 </div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gaabrielarthur&theme=tokyonight" alt="Detalhes do Perfil"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gaabrielarthur&theme=tokyonight" alt="Linguagens por Commit"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gaabrielarthur&theme=tokyonight" alt="Estatísticas"/>
+
+<br/>
+
+</div>
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=gaabrielarthur&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=0e75b6&style=for-the-badge"/>
+
+</div>
+
+---
+
+## 💡 Frase que me define
+
+<div align="center">
+
+> *"O sucesso é a soma de pequenos esforços repetidos dia após dia."*
+
+</div>
+
+<div align="center">
+
+### Obrigado pela visita! 🚀
+
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="320" alt="Animação de programação"/>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
