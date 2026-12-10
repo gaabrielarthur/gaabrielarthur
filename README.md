@@ -108,9 +108,7 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 
 <img src="https://github-profile-trophy.vercel.app/?username=gaabrielarthur&theme=tokyonight&no-frame=true&column=4" alt="Troféus do GitHub"/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=gaabrielarthur&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=0e75b6&style=for-the-badge" alt="Visualizações do perfil"/>
+<br/>
 
 </div>
 
