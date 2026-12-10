@@ -22,7 +22,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Bem-vindo+ao+meu+GitHub!;Full+Stack+com+foco+em+Back-end+%26+Dados;Java+%7C+Python+%7C+PostgreSQL+%7C+Node.js;HTML5+%7C+CSS3+%7C+JavaScript+%7C+TypeScript;Algoritmos+%26+Engenharia+de+Software"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Bem-vindo+ao+meu+GitHub!;Full+Stack+com+foco+em+Back-end+%26+Dados;Java+%7C+Python+%7C+PostgreSQL+%7C+Node.js;React+%7C+TypeScript+%7C+JavaScript+%7C+HTML+%7C+CSS;Algoritmos+%26+Engenharia+de+Software"/>
 
 </div>
 
@@ -35,7 +35,7 @@
 
 ### 📚 O que estou estudando e praticando
 - **Back-end & Dados:** Java, Python, PostgreSQL, SQL e Node.js
-- **Front-end & Web:** HTML5, CSS3, JavaScript e TypeScript
+- **Front-end & Web:** React, TypeScript, JavaScript, HTML5 e CSS3
 - **Fundamentos & Ferramentas:** C / C++, estruturas de dados, Git e GitHub
 
 ### 🎯 Objetivo
@@ -60,17 +60,18 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 ### Front-end & Web
 <div align="left">
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 </div>
 
 ### Ferramentas & Ambiente
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,py,postgres,nodejs,ts,js,html,css,git,github,vscode,eclipseIDE" />
+<img src="https://skillicons.dev/icons?i=java,py,postgres,nodejs,react,ts,js,html,css,git,github,vscode,eclipseIDE" />
 
 </div>
 
@@ -80,42 +81,4 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=gaabrielarthur&theme=tokyonight&hide_border=true" alt="Sequência de contribuições"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=gaabrielarthur&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Resumo de estatísticas"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaabrielarthur&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=gaabrielarthur&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=0e75b6&style=for-the-badge"/>
-
-</div>
-
----
-
-## 💡 Frase que me define
-
-<div align="center">
-
-> *"O sucesso é a soma de pequenos esforços repetidos dia após dia."*
-
-</div>
-
-<div align="center">
-
-### Obrigado pela visita! 🚀
-
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="320" alt="Animação de programação"/>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+<img src="
