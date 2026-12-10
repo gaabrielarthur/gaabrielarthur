@@ -106,9 +106,11 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gaabrielarthur&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Resumo de estatísticas"/>
+<img src="https://github-profile-trophy.vercel.app/?username=gaabrielarthur&theme=tokyonight&no-frame=true&column=4" alt="Troféus do GitHub"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaabrielarthur&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=gaabrielarthur&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=0e75b6&style=for-the-badge" alt="Visualizações do perfil"/>
 
 </div>
 
