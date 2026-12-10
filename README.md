@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Gabriel%20Arthur&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Back-end%20%26%20Dados&descAlignY=55"/>
+<img width="100%" src="./assets/banner-header.svg" alt="Banner Gabriel Arthur"/>type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Gabriel%20Arthur&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Back-end%20%26%20Dados&descAlignY=55"/>
 
 <h1 align="center">Olá 👋, eu sou o Gabriel Arthur</h1>
 
