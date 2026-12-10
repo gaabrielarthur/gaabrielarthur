@@ -97,7 +97,9 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 ## 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="Estatísticas do GitHub de Gabriel Arthur" />
+
+<img src="https://streak-stats.demolab.com?user=gaabrielarthur&theme=tokyonight&hide_border=true" alt="Sequência de contribuições"/>
+
 </div>
 
 <br/>
