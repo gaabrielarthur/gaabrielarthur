@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/banner-header.svg" alt="Banner Gabriel Arthur"/>type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Gabriel%20Arthur&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Back-end%20%26%20Dados&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Gabriel%20Arthur&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Back-end%20%26%20Dados&descAlignY=55"/>
 
 <h1 align="center">Olá 👋, eu sou o Gabriel Arthur</h1>
 
@@ -60,10 +60,11 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 ### Front-end & Web
 <div align="left">
 
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 </div>
 
@@ -86,10 +87,14 @@ Atuar como **Desenvolvedor Full Stack** (com forte ênfase em **Back-end e Dados
 
 <br/>
 
-
 <div align="center">
-  <img src="./github-metrics.svg" alt="Estatísticas do GitHub de Gabriel Arthur" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=gaabrielarthur&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Resumo de estatísticas"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaabrielarthur&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas"/>
+
 </div>
+
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=gaabrielarthur&label=Visualiza%C3%A7%C3%B5es+do+perfil&color=0e75b6&style=for-the-badge"/>
